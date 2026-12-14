@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Oficiales - Knights of Zuera</title>
+    <style>
+        :root {
+            --bg-dark: #0b0e14;
+            --card-bg: #151b26;
+            --card-hover: #1e2736;
+            --accent-blue: #38bdf8;
+            --accent-gold: #fbbf24;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border-color: #263143;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem 1rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            max-width: 600px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.14);
+            color: var(--accent-blue);
+            border: 1px solid rgba(56, 189, 248, 0.45);
+            padding: 0.25rem 0.75rem;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 0.75rem;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            margin-bottom: 0.5rem;
+            color: var(--accent-blue);
+        }
+
+        p.subtitle {
+            color: var(--text-muted);
+            font-size: 1rem;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            width: 100%;
+            max-width: 900px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 1.75rem;
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            background-color: var(--card-hover);
+            border-color: var(--accent-blue);
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+        }
+
+        .card-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .card h2 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: #ffffff;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            line-height: 1.5;
+            margin-bottom: 1.5rem;
+        }
+
+        .card-action {
+            color: var(--accent-blue);
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .card.coming-soon {
+            opacity: 0.55;
+            cursor: default;
+            border-style: dashed;
+        }
+
+        .card.coming-soon:hover {
+            transform: none;
+            border-color: var(--border-color);
+            background-color: var(--card-bg);
+            box-shadow: none;
+        }
+
+        footer {
+            margin-top: auto;
+            padding-top: 3rem;
+            color: var(--accent-blue);
+            font-weight: 600;
+            font-size: 0.9rem;
+            letter-spacing: 0.3px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="badge">Acceso Oficiales</div>
+        <h1>Knights of Zuera</h1>
+        <p class="subtitle">Centro de mando, seguimiento de eventos y herramientas de gestión del gremio.</p>
+    </header>
+
+    <main class="menu-grid">
+        
+        <!-- ENLACE 1: Asalto -->
+        <a href="Asalto.html" class="card">
+            <div>
+                <div class="card-icon">⚔️</div>
+                <h2>Asalto</h2>
+                <p>Consulta las puntuaciones, participación y rendimiento de los miembros en el Asalto.</p>
+            </div>
+            <div class="card-action">Abrir informe &rarr;</div>
+        </a>
+
+        <!-- ENLACE 2: Buscador_Pelotones -->
+        <a href="Buscador_Pelotones.html" class="card">
+            <div>
+                <div class="card-icon">🛡️</div>
+                <h2>Buscador de Pelotones</h2>
+                <p>Localiza unidades disponibles en el gremio para asignar pelotones en Batallas Territoriales.</p>
+            </div>
+            <div class="card-action">Ir al buscador &rarr;</div>
+        </a>
+
+        <!-- BLOQUE RESERVADO PARA FUTURAS SECCIONES -->
+        <div class="card coming-soon">
+            <div>
+                <div class="card-icon">🚧</div>
+                <h2>Próximamente</h2>
+                <p>Espacio reservado para nuevas herramientas o secciones que añadas más adelante.</p>
+            </div>
+            <div class="card-action" style="color: var(--text-muted);">En desarrollo</div>
+        </div>
+
+    </main>
+
+    <footer>
+        ✦ Frecuencia Segura Establecida • Knights of Zuera
+    </footer>
+
+</body>
+</html>
