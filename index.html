@@ -7,13 +7,12 @@
     <style>
         :root {
             --bg-dark: #0b0e14;
-            --card-bg: #151b26;
-            --card-hover: #1e2736;
+            --card-bg: rgba(15, 22, 34, 0.80);
+            --card-hover: rgba(25, 36, 54, 0.92);
             --accent-blue: #38bdf8;
-            --accent-gold: #fbbf24;
             --text-main: #f1f5f9;
-            --text-muted: #94a3b8;
-            --border-color: #263143;
+            --text-muted: #cbd5e1;
+            --border-color: rgba(56, 189, 248, 0.25);
         }
 
         * {
@@ -25,6 +24,13 @@
 
         body {
             background-color: var(--bg-dark);
+            background-image:
+                linear-gradient(to bottom, rgba(11, 14, 20, 0.72), rgba(11, 14, 20, 0.85)),
+                url('fondo-web.webp');
+            background-size: cover;
+            background-position: center top;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
             color: var(--text-main);
             min-height: 100vh;
             display: flex;
@@ -41,9 +47,9 @@
 
         .badge {
             display: inline-block;
-            background: rgba(56, 189, 248, 0.14);
+            background: rgba(11, 14, 20, 0.75);
             color: var(--accent-blue);
-            border: 1px solid rgba(56, 189, 248, 0.45);
+            border: 1px solid rgba(56, 189, 248, 0.5);
             padding: 0.25rem 0.75rem;
             border-radius: 999px;
             font-size: 0.8rem;
@@ -51,19 +57,22 @@
             letter-spacing: 1px;
             text-transform: uppercase;
             margin-bottom: 0.75rem;
+            backdrop-filter: blur(6px);
         }
 
         h1 {
-            font-size: 2.2rem;
+            font-size: 2.3rem;
             font-weight: 800;
             letter-spacing: -0.5px;
             margin-bottom: 0.5rem;
             color: var(--accent-blue);
+            text-shadow: 0 2px 12px rgba(0, 0, 0, 0.85);
         }
 
         p.subtitle {
-            color: var(--text-muted);
+            color: var(--text-main);
             font-size: 1rem;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
         }
 
         .menu-grid {
@@ -76,6 +85,8 @@
 
         .card {
             background-color: var(--card-bg);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
             border: 1px solid var(--border-color);
             border-radius: 12px;
             padding: 1.75rem;
@@ -87,13 +98,14 @@
             justify-content: space-between;
             position: relative;
             overflow: hidden;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
         }
 
         .card:hover {
             background-color: var(--card-hover);
             border-color: var(--accent-blue);
             transform: translateY(-4px);
-            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+            box-shadow: 0 12px 28px rgba(56, 189, 248, 0.2);
         }
 
         .card-icon {
@@ -124,7 +136,7 @@
         }
 
         .card.coming-soon {
-            opacity: 0.55;
+            opacity: 0.65;
             cursor: default;
             border-style: dashed;
         }
@@ -133,7 +145,7 @@
             transform: none;
             border-color: var(--border-color);
             background-color: var(--card-bg);
-            box-shadow: none;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
         }
 
         footer {
@@ -144,6 +156,7 @@
             font-size: 0.9rem;
             letter-spacing: 0.3px;
             text-align: center;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
         }
     </style>
 </head>
@@ -156,8 +169,7 @@
     </header>
 
     <main class="menu-grid">
-        
-        <!-- ENLACE 1: Asalto -->
+
         <a href="Asalto.html" class="card">
             <div>
                 <div class="card-icon">⚔️</div>
@@ -167,7 +179,6 @@
             <div class="card-action">Abrir informe &rarr;</div>
         </a>
 
-        <!-- ENLACE 2: Buscador_Pelotones -->
         <a href="Buscador_Pelotones.html" class="card">
             <div>
                 <div class="card-icon">🛡️</div>
@@ -177,12 +188,11 @@
             <div class="card-action">Ir al buscador &rarr;</div>
         </a>
 
-        <!-- BLOQUE RESERVADO PARA FUTURAS SECCIONES -->
         <div class="card coming-soon">
             <div>
                 <div class="card-icon">🚧</div>
                 <h2>Próximamente</h2>
-                <p>Espacio reservado para nuevas herramientas o secciones que se añadan más adelante.</p>
+                <p>Espacio reservado para nuevas herramientas o secciones que añadas más adelante.</p>
             </div>
             <div class="card-action" style="color: var(--text-muted);">En desarrollo</div>
         </div>
