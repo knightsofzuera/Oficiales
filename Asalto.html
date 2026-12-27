@@ -15,841 +15,841 @@
       <input type='text' id='buscadorJugador' placeholder='Escribe el nombre del jugador...' onkeyup='filtrarJugadores()' oninput='filtrarJugadores()' style='width: 100%; box-sizing: border-box; padding: 10px 12px; background-color: #0b1320; border: 1px solid #38bdf8; border-radius: 8px; color: #f8fafc; font-size: 14px; outline: none;'>
     </div>
     <div style='background-color: #131f33; border: 1px solid #243652; border-radius: 10px; padding: 14px; overflow-x: auto;'>
-      <table id='tablaRaids' style='width: 100%; border-collapse: collapse; font-size: 13px; color: #e2e8f0;'>
+      <table id='tablaRaids' style='width: auto; min-width: 100%; border-collapse: collapse; font-size: 13px; color: #e2e8f0; table-layout: auto;'>
         <thead>
           <tr style='background-color: #1b2c47; color: #38bdf8; border-bottom: 2px solid #2b4368;'>
-            <th onclick='ordenarColumna(0, "texto")' style='padding: 10px 12px; text-align: left; font-weight: 700; cursor: pointer; user-select: none;' title='Pulsar para ordenar'>Jugador <span class='flecha-ord'></span></th>
-            <th onclick='ordenarColumna(1, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none;' title='Pulsar para ordenar'>Max <span class='flecha-ord'></span></th>
-            <th onclick='ordenarColumna(2, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none;' title='Pulsar para ordenar'>Estimate <span class='flecha-ord'></span></th>
-            <th onclick='ordenarColumna(3, "texto")' style='padding: 10px 10px; text-align: center; font-weight: 700; cursor: pointer; user-select: none;' title='Pulsar para ordenar'>MG <span class='flecha-ord'></span></th>
-            <th onclick='ordenarColumna(4, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none;' title='Pulsar para ordenar'>17/11 <span class='flecha-ord'></span></th>
-            <th onclick='ordenarColumna(5, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none;' title='Pulsar para ordenar'>23/11 <span class='flecha-ord'></span></th>
-            <th onclick='ordenarColumna(6, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none;' title='Pulsar para ordenar'>30/11 <span class='flecha-ord'></span></th>
-            <th onclick='ordenarColumna(7, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none;' title='Pulsar para ordenar'>05/12 <span class='flecha-ord'></span></th>
-            <th onclick='ordenarColumna(8, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none;' title='Pulsar para ordenar'>11/12 <span class='flecha-ord'></span></th>
-            <th onclick='ordenarColumna(9, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none;' title='Pulsar para ordenar'>19/12 <span class='flecha-ord'></span></th>
-            <th onclick='ordenarColumna(10, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none;' title='Pulsar para ordenar'>24/12 <span class='flecha-ord'></span></th>
-            <th onclick='ordenarColumna(11, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none;' title='Pulsar para ordenar'>Columna8 <span class='flecha-ord'></span></th>
-            <th onclick='ordenarColumna(12, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none;' title='Pulsar para ordenar'>Columna9 <span class='flecha-ord'></span></th>
-            <th onclick='ordenarColumna(13, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none;' title='Pulsar para ordenar'>Columna10 <span class='flecha-ord'></span></th>
+            <th onclick='ordenarColumna(0, "texto")' style='padding: 10px 12px; text-align: left; font-weight: 700; cursor: pointer; user-select: none; white-space: nowrap;' title='Pulsar para ordenar'>Jugador <span class='flecha-ord'></span></th>
+            <th onclick='ordenarColumna(1, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none; white-space: nowrap;' title='Pulsar para ordenar'>Max <span class='flecha-ord'></span></th>
+            <th onclick='ordenarColumna(2, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none; white-space: nowrap;' title='Pulsar para ordenar'>Estimate <span class='flecha-ord'></span></th>
+            <th onclick='ordenarColumna(3, "texto")' style='padding: 10px 6px; width: 1%; text-align: center; font-weight: 700; cursor: pointer; user-select: none; white-space: nowrap;' title='Pulsar para ordenar'>MG <span class='flecha-ord'></span></th>
+            <th onclick='ordenarColumna(4, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none; white-space: nowrap;' title='Pulsar para ordenar'>17/11 <span class='flecha-ord'></span></th>
+            <th onclick='ordenarColumna(5, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none; white-space: nowrap;' title='Pulsar para ordenar'>23/11 <span class='flecha-ord'></span></th>
+            <th onclick='ordenarColumna(6, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none; white-space: nowrap;' title='Pulsar para ordenar'>30/11 <span class='flecha-ord'></span></th>
+            <th onclick='ordenarColumna(7, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none; white-space: nowrap;' title='Pulsar para ordenar'>05/12 <span class='flecha-ord'></span></th>
+            <th onclick='ordenarColumna(8, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none; white-space: nowrap;' title='Pulsar para ordenar'>11/12 <span class='flecha-ord'></span></th>
+            <th onclick='ordenarColumna(9, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none; white-space: nowrap;' title='Pulsar para ordenar'>19/12 <span class='flecha-ord'></span></th>
+            <th onclick='ordenarColumna(10, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none; white-space: nowrap;' title='Pulsar para ordenar'>24/12 <span class='flecha-ord'></span></th>
+            <th onclick='ordenarColumna(11, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none; white-space: nowrap;' title='Pulsar para ordenar'>Columna8 <span class='flecha-ord'></span></th>
+            <th onclick='ordenarColumna(12, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none; white-space: nowrap;' title='Pulsar para ordenar'>Columna9 <span class='flecha-ord'></span></th>
+            <th onclick='ordenarColumna(13, "numero")' style='padding: 10px 10px; text-align: right; font-weight: 700; cursor: pointer; user-select: none; white-space: nowrap;' title='Pulsar para ordenar'>Columna10 <span class='flecha-ord'></span></th>
           </tr>
         </thead>
         <tbody>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Al Zeed</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>3.142</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>3.140</td>
-            <td style='padding: 8px 10px; text-align: center; color: #64748b;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>1.800</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.414</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.550</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.550</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.691</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.000</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.142</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Al Zeed</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>3.142</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>3.140</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; color: #64748b; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>1.800</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.414</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.550</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.550</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.691</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.000</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.142</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Alejandro84</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>3.450</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>4.100</td>
-            <td style='padding: 8px 10px; text-align: center; color: #64748b;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.210</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.400</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.718</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.102</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.310</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.450</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.300</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Alejandro84</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>3.450</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>4.100</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; color: #64748b; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.210</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.400</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.718</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.102</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.310</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.450</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.300</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Amon</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>3.183</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>3.689</td>
-            <td style='padding: 8px 10px; text-align: center; color: #64748b;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>1.908</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.805</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.250</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.717</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.824</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.183</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.150</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Amon</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>3.183</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>3.689</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; color: #64748b; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>1.908</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.805</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.250</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.717</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.824</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.183</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.150</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Bisonte5</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>11.700</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>11.412</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>4.494</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>8.400</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>9.900</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>11.640</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>11.700</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>11.700</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>11.700</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Bisonte5</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>11.700</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>11.412</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>4.494</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>8.400</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>9.900</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>11.640</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>11.700</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>11.700</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>11.700</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Boss Lenam</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>7.492</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>6.826</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.760</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.200</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.384</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.000</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.586</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.600</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>7.492</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Boss Lenam</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>7.492</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>6.826</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.760</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.200</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.384</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.000</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.586</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.600</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>7.492</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Dark Lestat</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>10.224</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>10.606</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>7.244</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>9.600</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>10.128</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>10.176</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>10.200</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>10.068</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>10.224</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Dark Lestat</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>10.224</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>10.606</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>7.244</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>9.600</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>10.128</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>10.176</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>10.200</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>10.068</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>10.224</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Dark Pou</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>7.648</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>5.908</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.100</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.100</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>5.100</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.000</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.000</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.600</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>7.648</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Dark Pou</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>7.648</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>5.908</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.100</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.100</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>5.100</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.000</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.000</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.600</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>7.648</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Darkdrizzt</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>9.300</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>8.702</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>3.284</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.460</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.904</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.000</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.900</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>8.100</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>9.300</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Darkdrizzt</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>9.300</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>8.702</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>3.284</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.460</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.904</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.000</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.900</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>8.100</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>9.300</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Desito</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>1.800</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>1.386</td>
-            <td style='padding: 8px 10px; text-align: center; color: #64748b;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>1.200</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>1.650</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>1.650</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>1.800</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>1.800</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>1.800</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>1.800</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Desito</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>1.800</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>1.386</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; color: #64748b; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>1.200</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>1.650</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>1.650</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>1.800</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>1.800</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>1.800</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>1.800</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Dess721</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>5.700</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>5.644</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.100</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.400</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.840</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.312</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.400</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.700</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.700</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Dess721</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>5.700</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>5.644</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.100</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.400</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.840</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.312</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.400</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.700</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.700</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Dx77</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>6.628</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>8.017</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>4.050</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.800</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.628</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Dx77</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>6.628</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>8.017</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>4.050</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.800</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.628</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Elchicotemido</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>4.500</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>5.143</td>
-            <td style='padding: 8px 10px; text-align: center; color: #64748b;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.400</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.000</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.850</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.150</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.500</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.500</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.350</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Elchicotemido</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>4.500</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>5.143</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; color: #64748b; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.400</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.000</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.850</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.150</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.500</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.500</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.350</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>federico</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>9.300</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>9.469</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>3.210</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.848</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.600</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.564</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.720</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>8.400</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>9.300</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>federico</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>9.300</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>9.469</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>3.210</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.848</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.600</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.564</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.720</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>8.400</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>9.300</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Ferlsm</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>6.600</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>5.952</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.930</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.624</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.954</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.788</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.068</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.600</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.600</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Ferlsm</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>6.600</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>5.952</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.930</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.624</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.954</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.788</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.068</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.600</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.600</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Iky</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>4.274</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>5.290</td>
-            <td style='padding: 8px 10px; text-align: center; color: #64748b;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>1.710</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.150</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.120</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.274</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.154</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.774</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.838</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Iky</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>4.274</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>5.290</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; color: #64748b; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>1.710</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.150</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.120</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.274</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.154</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.774</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.838</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Jefe Niebla Caswen</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>7.200</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>7.495</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>1.812</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.764</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.648</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.246</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.744</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.180</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>7.200</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Jefe Niebla Caswen</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>7.200</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>7.495</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>1.812</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.764</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.648</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.246</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.744</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.180</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>7.200</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>JŁâw</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>4.704</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>4.770</td>
-            <td style='padding: 8px 10px; text-align: center; color: #64748b;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.850</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.110</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.038</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.038</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>1.584</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.224</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.704</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>JŁâw</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>4.704</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>4.770</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; color: #64748b; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.850</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.110</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.038</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.038</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>1.584</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.224</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.704</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>JohnPaul Jones</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>5.400</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>5.644</td>
-            <td style='padding: 8px 10px; text-align: center; color: #64748b;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.700</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.200</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.428</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.100</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.100</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.100</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.400</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>JohnPaul Jones</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>5.400</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>5.644</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; color: #64748b; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.700</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.200</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.428</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.100</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.100</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.100</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.400</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Josey Wales</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>4.296</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>6.900</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.562</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.874</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.720</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.816</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.164</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.108</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.296</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Josey Wales</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>4.296</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>6.900</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.562</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.874</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.720</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.816</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.164</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.108</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.296</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Kintj</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>4.500</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>4.462</td>
-            <td style='padding: 8px 10px; text-align: center; color: #64748b;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.310</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>450</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.494</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.446</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.086</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.500</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.488</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Kintj</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>4.500</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>4.462</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; color: #64748b; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.310</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>450</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.494</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.446</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.086</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.500</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.488</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Krant</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>4.268</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>6.215</td>
-            <td style='padding: 8px 10px; text-align: center; color: #64748b;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.799</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.730</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>980</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.378</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.268</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.122</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.104</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Krant</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>4.268</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>6.215</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; color: #64748b; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.799</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.730</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>980</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.378</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.268</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.122</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.104</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Krathyyy</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>4.792</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>5.318</td>
-            <td style='padding: 8px 10px; text-align: center; color: #64748b;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.352</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.156</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.792</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.176</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.996</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.366</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.688</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Krathyyy</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>4.792</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>5.318</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; color: #64748b; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.352</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.156</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.792</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.176</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.996</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.366</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.688</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Lalininja</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>3.000</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>3.000</td>
-            <td style='padding: 8px 10px; text-align: center; color: #64748b;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>1.950</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>1.934</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.400</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.700</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.948</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.000</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.000</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Lalininja</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>3.000</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>3.000</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; color: #64748b; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>1.950</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>1.934</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.400</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.700</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.948</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.000</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.000</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>lealiam</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>9.600</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>9.469</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>5.016</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.400</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.900</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>7.056</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>7.200</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>8.700</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>9.600</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>lealiam</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>9.600</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>9.469</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>5.016</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.400</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.900</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>7.056</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>7.200</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>8.700</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>9.600</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>LNM</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>7.800</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>7.379</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.734</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.346</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.004</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.216</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.368</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>7.200</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>7.800</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>LNM</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>7.800</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>7.379</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.734</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.346</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.004</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.216</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.368</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>7.200</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>7.800</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Lobezno</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>4.800</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>6.153</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.226</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.312</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.000</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.288</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.450</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.122</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.800</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Lobezno</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>4.800</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>6.153</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.226</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.312</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.000</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.288</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.450</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.122</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.800</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>lobo</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>4.984</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>5.337</td>
-            <td style='padding: 8px 10px; text-align: center; color: #64748b;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.494</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.164</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.396</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.236</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.900</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.984</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.242</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>lobo</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>4.984</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>5.337</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; color: #64748b; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.494</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.164</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.396</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.236</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.900</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.984</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.242</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Lucas Trotacielos</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>5.700</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>5.115</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.700</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Lucas Trotacielos</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>5.700</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>5.115</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.700</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>MarceloDarthVader</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>6.600</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>6.434</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>5.100</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.000</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.600</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>MarceloDarthVader</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>6.600</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>6.434</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>5.100</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.000</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.600</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>mcant</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>6.900</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>6.679</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.898</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.900</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.400</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.548</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.556</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.300</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.900</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>mcant</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>6.900</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>6.679</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.898</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.900</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.400</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.548</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.556</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.300</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.900</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>MrJM</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>5.700</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>5.444</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.656</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.982</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.402</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.450</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.450</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.800</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.700</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>MrJM</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>5.700</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>5.444</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.656</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.982</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.402</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.450</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.450</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.800</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.700</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>OAAG</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>5.330</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>5.193</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.700</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.000</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.500</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.704</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.744</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.330</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.500</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>OAAG</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>5.330</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>5.193</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.700</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.000</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.500</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.704</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.744</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.330</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.500</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Osis</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>7.500</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>7.376</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>3.492</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.644</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.500</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>7.002</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.900</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>7.500</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>7.500</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Osis</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>7.500</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>7.376</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>3.492</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.644</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.500</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>7.002</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.900</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>7.500</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>7.500</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>PeCasben</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>6.900</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>6.369</td>
-            <td style='padding: 8px 10px; text-align: center; color: #64748b;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>3.442</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.200</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.650</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.100</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.700</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.000</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.900</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>PeCasben</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>6.900</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>6.369</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; color: #64748b; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>3.442</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.200</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.650</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.100</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.700</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.000</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.900</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Pirex Skylord</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>8.400</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>8.190</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>4.200</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.100</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.000</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.276</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.252</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>7.500</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>8.400</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Pirex Skylord</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>8.400</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>8.190</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>4.200</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.100</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.000</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.276</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.252</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>7.500</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>8.400</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Rick</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>4.648</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>5.400</td>
-            <td style='padding: 8px 10px; text-align: center; color: #64748b;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.400</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.670</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.736</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.618</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.738</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.488</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.648</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Rick</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>4.648</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>5.400</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; color: #64748b; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.400</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.670</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.736</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.618</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.738</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.488</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.648</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>SamuRod</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>3.792</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>5.543</td>
-            <td style='padding: 8px 10px; text-align: center; color: #64748b;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.126</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.506</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.910</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.856</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.928</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.008</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.792</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>SamuRod</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>3.792</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>5.543</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; color: #64748b; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.126</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.506</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.910</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.856</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.928</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.008</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.792</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Sefjo goor</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>3.600</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>4.342</td>
-            <td style='padding: 8px 10px; text-align: center; color: #64748b;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.250</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.976</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.000</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.150</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.528</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.600</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.000</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Sefjo goor</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>3.600</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>4.342</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; color: #64748b; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.250</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.976</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.000</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.150</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.528</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.600</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.000</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>sicario</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>5.172</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>8.556</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.680</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.720</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.500</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>4.446</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.172</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.000</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.100</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>sicario</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>5.172</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>8.556</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.680</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.720</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.500</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>4.446</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.172</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.000</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.100</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>simpa</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>9.060</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>8.754</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>4.116</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.892</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>7.064</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>8.660</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>8.700</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>9.012</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>9.060</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>simpa</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>9.060</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>8.754</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>4.116</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.892</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>7.064</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>8.660</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>8.700</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>9.012</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>9.060</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Spidy</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>8.400</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>7.919</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.800</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.400</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.120</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.896</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.660</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>7.800</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>8.400</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Spidy</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>8.400</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>7.919</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.800</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.400</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.120</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.896</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.660</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>7.800</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>8.400</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Subitron</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>7.800</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>7.526</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>4.200</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.464</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.088</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.400</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.400</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.292</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>7.800</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Subitron</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>7.800</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>7.526</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>4.200</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.464</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.088</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.400</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.400</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.292</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>7.800</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>SWC Wagg Doha</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>7.410</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>6.442</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>3.228</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.368</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.000</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.000</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.000</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.588</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>7.410</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>SWC Wagg Doha</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>7.410</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>6.442</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>3.228</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.368</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.000</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.000</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.000</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.588</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>7.410</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Tyron Brandt</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>6.000</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>5.816</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>3.204</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.962</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.774</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.270</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.016</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.248</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>6.000</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Tyron Brandt</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>6.000</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>5.816</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>3.204</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.962</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.774</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.270</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.016</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.248</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>6.000</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>WDG</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>5.700</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>5.530</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.396</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.296</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.100</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.400</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.352</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.700</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.400</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>WDG</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>5.700</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>5.530</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.396</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.296</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.100</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.400</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.352</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.700</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.400</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Zaon</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>2.940</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>4.328</td>
-            <td style='padding: 8px 10px; text-align: center; color: #64748b;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>1.696</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.100</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.100</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.538</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>1.500</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.456</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.940</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Zaon</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>2.940</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>4.328</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; color: #64748b; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>1.696</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.100</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.100</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.538</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>1.500</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.456</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.940</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Zarseem</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>4.372</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>4.455</td>
-            <td style='padding: 8px 10px; text-align: center; color: #64748b;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.442</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.235</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.850</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>2.850</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.150</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.672</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>4.372</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Zarseem</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>4.372</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>4.455</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; color: #64748b; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.442</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.235</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.850</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>2.850</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.150</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.672</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>4.372</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>Δαρθ Φράν</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>8.844</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1;'>8.509</td>
-            <td style='padding: 8px 10px; text-align: center; font-weight: 700; color: #22c55e;'>✔</td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>2.944</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.070</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.784</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>5.744</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>7.548</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>8.844</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>7.680</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>Δαρθ Φράν</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>8.844</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 400; color: #cbd5e1; white-space: nowrap;'>8.509</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; font-weight: 700; color: #22c55e; white-space: nowrap;'>✔</td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>2.944</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.070</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.784</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>5.744</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>7.548</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>8.844</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>7.680</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-jugador' style='border-bottom: 1px solid #1e2f4a;'>
-            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc;'>삼두정</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8;'>3.798</td>
-            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc;'>5.040</td>
-            <td style='padding: 8px 10px; text-align: center; color: #64748b;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700;'>3.150</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.276</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.642</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.658</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.732</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.690</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'>3.798</td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400;'></td>
+            <td class='col-jugador' style='padding: 8px 12px; text-align: left; font-weight: 600; color: #f8fafc; white-space: nowrap;'>삼두정</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #38bdf8; white-space: nowrap;'>3.798</td>
+            <td style='padding: 8px 10px; text-align: right; font-weight: 700; color: #c084fc; white-space: nowrap;'>5.040</td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; color: #64748b; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #fb7185; font-weight: 700; white-space: nowrap;'>3.150</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.276</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.642</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.658</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.732</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.690</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'>3.798</td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #cbd5e1; font-weight: 400; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-resumen' style='background-color: #1e3252; font-weight: 700; border-top: 2px solid #38bdf8; border-bottom: 1px solid #2b4368;'>
-            <td style='padding: 9px 12px; text-align: left; color: #38bdf8;'>Total</td>
-            <td style='padding: 9px 10px; text-align: right;'></td>
-            <td style='padding: 9px 10px; text-align: right;'></td>
-            <td style='padding: 9px 10px; text-align: center;'></td>
-            <td style='padding: 9px 10px; text-align: right; color: #f8fafc;'>139.175</td>
-            <td style='padding: 9px 10px; text-align: right; color: #f8fafc;'>177.252</td>
-            <td style='padding: 9px 10px; text-align: right; color: #f8fafc;'>198.868</td>
-            <td style='padding: 9px 10px; text-align: right; color: #f8fafc;'>220.335</td>
-            <td style='padding: 9px 10px; text-align: right; color: #f8fafc;'>236.837</td>
-            <td style='padding: 9px 10px; text-align: right; color: #f8fafc;'>266.709</td>
-            <td style='padding: 9px 10px; text-align: right; color: #f8fafc;'>286.094</td>
-            <td style='padding: 9px 10px; text-align: right;'></td>
-            <td style='padding: 9px 10px; text-align: right;'></td>
-            <td style='padding: 9px 10px; text-align: right;'></td>
+            <td style='padding: 9px 12px; text-align: left; color: #38bdf8; white-space: nowrap;'>Total</td>
+            <td style='padding: 9px 10px; text-align: right; white-space: nowrap;'></td>
+            <td style='padding: 9px 10px; text-align: right; white-space: nowrap;'></td>
+            <td style='padding: 9px 6px; width: 1%; text-align: center; white-space: nowrap;'></td>
+            <td style='padding: 9px 10px; text-align: right; color: #f8fafc; white-space: nowrap;'>139.175</td>
+            <td style='padding: 9px 10px; text-align: right; color: #f8fafc; white-space: nowrap;'>177.252</td>
+            <td style='padding: 9px 10px; text-align: right; color: #f8fafc; white-space: nowrap;'>198.868</td>
+            <td style='padding: 9px 10px; text-align: right; color: #f8fafc; white-space: nowrap;'>220.335</td>
+            <td style='padding: 9px 10px; text-align: right; color: #f8fafc; white-space: nowrap;'>236.837</td>
+            <td style='padding: 9px 10px; text-align: right; color: #f8fafc; white-space: nowrap;'>266.709</td>
+            <td style='padding: 9px 10px; text-align: right; color: #f8fafc; white-space: nowrap;'>286.094</td>
+            <td style='padding: 9px 10px; text-align: right; white-space: nowrap;'></td>
+            <td style='padding: 9px 10px; text-align: right; white-space: nowrap;'></td>
+            <td style='padding: 9px 10px; text-align: right; white-space: nowrap;'></td>
           </tr>
           <tr class='fila-resumen' style='background-color: #111c2e; font-style: italic;'>
-            <td style='padding: 8px 12px; text-align: left; color: #94a3b8;'>Incremento %</td>
-            <td style='padding: 8px 10px; text-align: right;'></td>
-            <td style='padding: 8px 10px; text-align: right;'></td>
-            <td style='padding: 8px 10px; text-align: center;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #38bdf8;'></td>
-            <td style='padding: 8px 10px; text-align: right; color: #38bdf8;'>27,4%</td>
-            <td style='padding: 8px 10px; text-align: right; color: #38bdf8;'>12,2%</td>
-            <td style='padding: 8px 10px; text-align: right; color: #38bdf8;'>10,8%</td>
-            <td style='padding: 8px 10px; text-align: right; color: #38bdf8;'>7,5%</td>
-            <td style='padding: 8px 10px; text-align: right; color: #38bdf8;'>12,6%</td>
-            <td style='padding: 8px 10px; text-align: right; color: #38bdf8;'>7,3%</td>
-            <td style='padding: 8px 10px; text-align: right;'></td>
-            <td style='padding: 8px 10px; text-align: right;'></td>
-            <td style='padding: 8px 10px; text-align: right;'></td>
+            <td style='padding: 8px 12px; text-align: left; color: #94a3b8; white-space: nowrap;'>Incremento %</td>
+            <td style='padding: 8px 10px; text-align: right; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; white-space: nowrap;'></td>
+            <td style='padding: 8px 6px; width: 1%; text-align: center; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #38bdf8; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; color: #38bdf8; white-space: nowrap;'>27,4%</td>
+            <td style='padding: 8px 10px; text-align: right; color: #38bdf8; white-space: nowrap;'>12,2%</td>
+            <td style='padding: 8px 10px; text-align: right; color: #38bdf8; white-space: nowrap;'>10,8%</td>
+            <td style='padding: 8px 10px; text-align: right; color: #38bdf8; white-space: nowrap;'>7,5%</td>
+            <td style='padding: 8px 10px; text-align: right; color: #38bdf8; white-space: nowrap;'>12,6%</td>
+            <td style='padding: 8px 10px; text-align: right; color: #38bdf8; white-space: nowrap;'>7,3%</td>
+            <td style='padding: 8px 10px; text-align: right; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; white-space: nowrap;'></td>
+            <td style='padding: 8px 10px; text-align: right; white-space: nowrap;'></td>
           </tr>
         </tbody>
       </table>
